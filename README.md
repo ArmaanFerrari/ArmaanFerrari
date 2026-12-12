@@ -32,7 +32,7 @@
     <td colspan="3" align="center">
       <h2>FERRARIXGAMER</h2>
       <sub><code>CLASS</code> Cybersecurity Researcher // Gamer &nbsp;·&nbsp; <code>LVL</code> 999 &nbsp;·&nbsp; <code>STATUS</code> 🟢 Online</sub><br/>
-      <sub><code>GUILD</code> Cyber Security Research Center, PEC &nbsp;·&nbsp; <code>RANK</code> Research Fellow</sub>
+      <sub><code>GUILD</code> Punjab Engineering College &nbsp;·&nbsp; <code>RANK</code> B.Tech CSE, final year</sub>
     </td>
   </tr>
  
@@ -69,7 +69,7 @@
   <tr>
     <td colspan="3" align="center">
       <sub><b>▸ BACKPACK</b></sub><br/><br/>
-      <img src="https://img.shields.io/badge/John_the_Ripper-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Aircrack--ng-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Gobuster-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Wifite-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/NumPy-1a1033?style=flat-square&logo=numpy&logoColor=c084fc" /> <img src="https://img.shields.io/badge/Pandas-1a1033?style=flat-square&logo=pandas&logoColor=22d3ee" /> <img src="https://img.shields.io/badge/Matplotlib-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Linux-1a1033?style=flat-square&logo=linux&logoColor=c084fc" /> <img src="https://img.shields.io/badge/Windows-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/VMware-1a1033?style=flat-square&logo=vmware&logoColor=f472b6" /> <img src="https://img.shields.io/badge/Git-1a1033?style=flat-square&logo=git&logoColor=c084fc" /> <img src="https://img.shields.io/badge/GitHub-1a1033?style=flat-square&logo=github&logoColor=22d3ee" />
+      <img src="https://img.shields.io/badge/John_the_Ripper-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Aircrack--ng-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Gobuster-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Wifite-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/NumPy-1a1033?style=flat-square&logo=numpy&logoColor=c084fc" /> <img src="https://img.shields.io/badge/Pandas-1a1033?style=flat-square&logo=pandas&logoColor=22d3ee" /> <img src="https://img.shields.io/badge/Matplotlib-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Docker-1a1033?style=flat-square&logo=docker&logoColor=22d3ee" /> <img src="https://img.shields.io/badge/FastAPI-1a1033?style=flat-square&logo=fastapi&logoColor=f472b6" /> <img src="https://img.shields.io/badge/NGINX-1a1033?style=flat-square&logo=nginx&logoColor=c084fc" /> <img src="https://img.shields.io/badge/Google_Cloud-1a1033?style=flat-square&logo=googlecloud&logoColor=22d3ee" /> <img src="https://img.shields.io/badge/Linux-1a1033?style=flat-square&logo=linux&logoColor=c084fc" /> <img src="https://img.shields.io/badge/Windows-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/VMware-1a1033?style=flat-square&logo=vmware&logoColor=f472b6" /> <img src="https://img.shields.io/badge/Git-1a1033?style=flat-square&logo=git&logoColor=c084fc" /> <img src="https://img.shields.io/badge/GitHub-1a1033?style=flat-square&logo=github&logoColor=22d3ee" />
     </td>
   </tr>
  
@@ -77,7 +77,7 @@
   <tr>
     <td colspan="3" align="center">
       <sub><b>▸ PASSIVE PERKS</b></sub><br/><br/>
-      <img src="https://img.shields.io/badge/OWASP_Top_10-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/NIST_CSF-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Threat_Detection-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Incident_Response-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Vulnerability_Assessment-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/SIEM-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Endpoint_Security-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/TCP%2FIP_·_DNS_·_DHCP-1a1033?style=flat-square" />
+      <img src="https://img.shields.io/badge/OWASP_Top_10-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/NIST_CSF-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Threat_Detection-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Incident_Response-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Vulnerability_Assessment-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Federated_Learning_Security-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/SIEM-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Endpoint_Security-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/TCP%2FIP_·_DNS_·_DHCP-1a1033?style=flat-square" />
     </td>
   </tr>
  
@@ -94,9 +94,8 @@
   <tr>
     <td colspan="3">
             <sub><b>▸ ACTIVE QUESTS</b></sub><br/><br/>
-            📡 Hunting telecom fraud and network anomalies with ML · <sub>DoT-funded research</sub><br/>
-            🛡️ Clearing more <b>TryHackMe</b> rooms<br/>
-            🎓 B.E. CSE at PEC · <sub>final boss: May 2027</sub><br/>
+            🛡️ Climbing the <b>TryHackMe</b> ranks · <sub>currently top 15%</sub><br/>
+            🎓 B.Tech CSE at PEC · <sub>final boss: May 2027</sub><br/>
             🧩 Looking for a crew for CTFs and collabs
     </td>
   </tr>
@@ -105,11 +104,14 @@
   <tr>
     <td colspan="3">
             <sub><b>▸ ACHIEVEMENTS</b></sub><br/><br/>
-            🏆 <b>Research Fellow</b> · <sub>Cyber Security Research Center, PEC</sub><br/>
-            🛡️ <b>20+ Labs Cleared</b> · <sub>TryHackMe: web exploitation, enumeration, privesc</sub><br/>
-            🤖 <b>Built an AI Sidekick</b> · <sub>voice assistant with YOLOv7 screen vision</sub><br/>
+            🧪 <b>Research Intern</b> · <sub>IIT BHU: built a defense against poisoning attacks in federated learning</sub><br/>
+            🏆 <b>Research Fellow</b> · <sub>Cyber Security Research Center, PEC: telecom fraud and anomaly detection with ML</sub><br/>
+            🎭 <b>Deepfake Hunter</b> · <sub>XceptionNet classifier, 91.76% accuracy on FaceForensics++, deployed on GCP</sub><br/>
+            🛡️ <b>50+ Labs Cleared</b> · <sub>TryHackMe, top 15%</sub><br/>
+            🚩 <b>Capture the Flag</b> · <sub>competed in Hackfinity Battle</sub><br/>
             🔐 <b>Password Breaker</b> · <sub>strength analyzer with entropy scoring and crack-time estimates</sub><br/>
-            🎭 <b>Party Leader</b> · <sub>led a 30+ member team in the Dramatics Club</sub><br/>
+            🤖 <b>Built an AI Sidekick</b> · <sub><a href="https://github.com/ArmaanFerrari/Beisaka">Beisaka</a>: voice assistant with YOLOv7 screen vision</sub><br/>
+            🎭 <b>Party Leader</b> · <sub>fourth-year in the Dramatics Club, led a 30+ member junior team</sub><br/>
             🔒 <b>???</b> · <sub><i>locked, keep grinding</i></sub>
     </td>
   </tr>
