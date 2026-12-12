@@ -1,60 +1,94 @@
+<!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <b>FerrariXGamer</b>, <code>ArmaanFerrari</code>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1033,50:7c3aed,100:22d3ee&height=200&section=header&text=FerrariXGamer&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=//%20player%20connected&descAlignY=60&descSize=18&animation=twinkling" width="100%" />
 </p>
  
 <p align="center">
-  <sub><i>Gamer · Aspiring Hacker · TypeScript dev</i></sub>
+  <a href="https://github.com/ArmaanFerrari">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=620&lines=Booting+FerrariXGamer.exe...;Access+granted.+Welcome+back%2C+player.;Grinding+TryHackMe+rooms+%F0%9F%95%B9%EF%B8%8F;Game+on.+Hack+on.;Patching+reality+one+commit+at+a+time." alt="Typing intro" />
+  </a>
 </p>
  
 <p align="center">
-  / <a href="https://tryhackme.com/p/ArmaanAKAFerrari"><code>tryhackme</code></a>
-  / <a href="https://github.com/ArmaanFerrari?tab=repositories"><code>repos</code></a>
-  /
-  <!-- add more links the same way, e.g.:  / <a href="https://x.com/yourname"><code>x</code></a> -->
+  <img src="https://img.shields.io/badge/LV.99-HACKER_MODE-c084fc?style=for-the-badge&labelColor=1a1033" alt="Level" />
+  <img src="https://komarev.com/ghpvc/?username=ArmaanFerrari&color=7c3aed&style=for-the-badge&label=PLAYERS+CONNECTED" alt="Profile views" />
+  <a href="https://tryhackme.com/p/ArmaanAKAFerrari">
+    <img src="https://img.shields.io/badge/TryHackMe-1a1033?style=for-the-badge&logo=tryhackme&logoColor=22d3ee" alt="TryHackMe" />
+  </a>
 </p>
  
+<!-- ═══════════════ YOUR SILVER WOLF GIF ═══════════════ -->
 <p align="center">
-  <img src="https://img.shields.io/badge/TryHackMe-1a1033?style=for-the-badge&logo=tryhackme&logoColor=22d3ee" />
-  <img src="https://img.shields.io/badge/TypeScript-1a1033?style=for-the-badge&logo=typescript&logoColor=c084fc" />
+  <img src="[YOUR_GIF_URL_HERE](https://media1.tenor.com/m/vV4FH_VP86cAAAAC/silverwolf-silver-wolf-sp.gif)" width="460" />
+</p>
+ 
+---
+ 
+### `> whoami`
+ 
+```ts
+const ferrari = {
+  handle:     "FerrariXGamer",
+  class:      "Gamer // Aspiring Hacker",
+  mainQuest:  "Learning cybersecurity, one room at a time",
+  sideQuests: ["building cool stuff", "breaking cool stuff (legally)"],
+  status:     "online 🟢",
+};
+```
+ 
+### `> cat current_quests.log`
+ 
+- 🛡️ Clearing rooms on **TryHackMe** and leveling up my security skills
+- 🐧 Living in the **Linux** terminal more than I probably should
+- 🎮 Gaming in between commits
+- 📡 Open to collabs on fun projects, CTFs and anything with a glitchy aesthetic
+ 
+### `> ./achievements --unlocked`
+ 
+| | |
+|---|---|
+| 🏆 **First Blood** | Rooted my first TryHackMe box |
+| 🧩 **Speedrunner** | Shipped a project before the coffee went cold |
+| 🕹️ **No-Life Mode** | Stayed up past 3 a.m. "just one more room" |
+| 🔒 **???** | *Locked. Keep grinding.* |
+ 
+---
+ 
+### `> ls ./loadout`
+ 
+<p align="left">
+  <img src="https://img.shields.io/badge/TypeScript-1a1033?style=for-the-badge&logo=typescript&logoColor=22d3ee" />
+  <img src="https://img.shields.io/badge/JavaScript-1a1033?style=for-the-badge&logo=javascript&logoColor=f472b6" />
+  <img src="https://img.shields.io/badge/CSS-1a1033?style=for-the-badge&logo=css&logoColor=c084fc" />
+  <img src="https://img.shields.io/badge/Python-1a1033?style=for-the-badge&logo=python&logoColor=c084fc" />
+  <img src="https://img.shields.io/badge/Bash-1a1033?style=for-the-badge&logo=gnubash&logoColor=22d3ee" />
   <img src="https://img.shields.io/badge/Linux-1a1033?style=for-the-badge&logo=linux&logoColor=f472b6" />
-</p>
- 
-<p align="center">
-  <!-- 🎮 YOUR GIF GOES HERE: replace the link below with your GIF's URL -->
-  <img src="YOUR_GIF_URL_HERE" width="420" />
+  <img src="https://img.shields.io/badge/Kali_Linux-1a1033?style=for-the-badge&logo=kalilinux&logoColor=c084fc" />
+  <img src="https://img.shields.io/badge/Git-1a1033?style=for-the-badge&logo=git&logoColor=22d3ee" />
+  <img src="https://img.shields.io/badge/VS_Code-1a1033?style=for-the-badge&logo=visualstudiocode&logoColor=f472b6" />
 </p>
  
 ---
  
-Gamer by day, aspiring hacker by night. I'm learning cybersecurity one TryHackMe room at a time, building web stuff in TypeScript, and breaking it to see how it works. Respawning between commits.
- 
----
- 
-### selected work
- 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/ArmaanFerrari/Beisaka"><b>Beisaka</b></a><br/>
-      One or two lines on what Beisaka does and what you used to build it.
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/ArmaanFerrari/Guri-Portfolio"><b>Guri-Portfolio</b></a><br/>
-      One or two lines on what this portfolio is and what you used to build it.
-    </td>
-  </tr>
-</table>
- 
----
- 
-### stats
+### `> ./stats --render`
  
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ArmaanFerrari&show_icons=true&hide_border=true&bg_color=0d0b1a&title_color=c084fc&text_color=e2e8f0&icon_color=22d3ee&ring_color=f472b6&custom_title=Player%20Stats" />
-  <img height="160" src="https://streak-stats.demolab.com?user=ArmaanFerrari&hide_border=true&background=0D0B1A&ring=F472B6&fire=C084FC&currStreakLabel=22D3EE&sideNums=E2E8F0&sideLabels=C084FC&dates=94A3B8&currStreakNum=E2E8F0" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ArmaanFerrari&show_icons=true&hide_border=true&bg_color=0d0b1a&title_color=c084fc&text_color=e2e8f0&icon_color=22d3ee&ring_color=f472b6&custom_title=Player%20Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArmaanFerrari&layout=compact&hide_border=true&bg_color=0d0b1a&title_color=c084fc&text_color=e2e8f0&custom_title=Equipped%20Languages" />
 </p>
  
 <p align="center">
-  <sub><code>[ SESSION ACTIVE ] — thanks for dropping by, player 👾</code></sub>
+  <img src="https://streak-stats.demolab.com?user=ArmaanFerrari&hide_border=true&background=0D0B1A&ring=F472B6&fire=C084FC&currStreakLabel=22D3EE&sideNums=E2E8F0&sideLabels=C084FC&dates=94A3B8&currStreakNum=E2E8F0" />
+</p>
+ 
+---
+ 
+<p align="center">
+  <code>[ SESSION ACTIVE ] — thanks for dropping by, player 👾</code>
+</p>
+ 
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:7c3aed,100:1a1033&height=120&section=footer" width="100%" />
 </p>
  
