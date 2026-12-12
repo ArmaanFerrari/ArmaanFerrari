@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 jobs:
-  rotate:
+  update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -21,7 +21,7 @@ jobs:
           if [ -z "$choices" ]; then echo "No other GIFs to switch to"; exit 0; fi
           next=$(echo "$choices" | shuf -n 1)
           echo "Switching from $current to $next"
-          sed -i "s#<!-- GIF -->.*<!-- /GIF -->#<!-- GIF --><img src=\"$next\" width=\"460\" /><!-- /GIF -->#" README.md
+          sed -i "s#\(<!-- GIF --><img src=\"\)[^\"]*#\1$next#" README.md
 
       - name: Commit the change
         run: |
