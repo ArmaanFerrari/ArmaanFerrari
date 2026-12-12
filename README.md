@@ -1,16 +1,82 @@
-## Hi there 👋
+<!-- ═══════════════ HEADER ═══════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1033,50:7c3aed,100:22d3ee&height=200&section=header&text=FerrariXGamer&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=//%20player%20connected&descAlignY=60&descSize=18&animation=twinkling" width="100%" />
+</p>
 
-<!--
-**ArmaanFerrari/ArmaanFerrari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/ArmaanFerrari">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=620&lines=Booting+FerrariXGamer.exe...;Access+granted.+Welcome+back%2C+player.;Grinding+TryHackMe+rooms+%F0%9F%95%B9%EF%B8%8F;Game+on.+Hack+on.;Patching+reality+one+commit+at+a+time." alt="Typing intro" />
+  </a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ArmaanFerrari&color=7c3aed&style=for-the-badge&label=PLAYERS+CONNECTED" alt="Profile views" />
+  <a href="https://tryhackme.com/p/ArmaanAKAFerrari">
+    <img src="https://img.shields.io/badge/TryHackMe-1a1033?style=for-the-badge&logo=tryhackme&logoColor=22d3ee" alt="TryHackMe" />
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### `> whoami`
+
+```bash
+┌──(ferrari㉿xgamer)-[~]
+└─$ cat player.json
+{
+  "handle":      "FerrariXGamer",
+  "alias":       "ArmaanFerrari",
+  "class":       "Gamer // Aspiring Hacker",
+  "main_quest":  "Learning cybersecurity, one room at a time",
+  "side_quests": ["building cool stuff", "breaking cool stuff (legally)"],
+  "status":      "online ▓▓▓▓▓▓▓░░░ 70% loaded"
+}
+```
+
+### `> cat current_quests.log`
+
+- 🛡️ Clearing rooms on **TryHackMe** and leveling up my security skills
+- 🐧 Living in the **Linux** terminal more than I probably should
+- 🎮 Gaming in between commits
+- 📡 Open to collabs on fun projects, CTFs and anything with a glitchy aesthetic
+
+---
+
+### `> ls ./loadout`
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-1a1033?style=for-the-badge&logo=python&logoColor=c084fc" />
+  <img src="https://img.shields.io/badge/Bash-1a1033?style=for-the-badge&logo=gnubash&logoColor=22d3ee" />
+  <img src="https://img.shields.io/badge/Linux-1a1033?style=for-the-badge&logo=linux&logoColor=f472b6" />
+  <img src="https://img.shields.io/badge/Kali_Linux-1a1033?style=for-the-badge&logo=kalilinux&logoColor=c084fc" />
+  <img src="https://img.shields.io/badge/Git-1a1033?style=for-the-badge&logo=git&logoColor=22d3ee" />
+  <img src="https://img.shields.io/badge/VS_Code-1a1033?style=for-the-badge&logo=visualstudiocode&logoColor=f472b6" />
+</p>
+
+---
+
+### `> ./stats --render`
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ArmaanFerrari&show_icons=true&hide_border=true&bg_color=0d0b1a&title_color=c084fc&text_color=e2e8f0&icon_color=22d3ee&ring_color=f472b6&custom_title=Player%20Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArmaanFerrari&layout=compact&hide_border=true&bg_color=0d0b1a&title_color=c084fc&text_color=e2e8f0&custom_title=Equipped%20Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ArmaanFerrari&hide_border=true&background=0D0B1A&ring=F472B6&fire=C084FC&currStreakLabel=22D3EE&sideNums=E2E8F0&sideLabels=C084FC&dates=94A3B8&currStreakNum=E2E8F0" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ArmaanFerrari&bg_color=0d0b1a&color=c084fc&line=22d3ee&point=f472b6&area=true&area_color=7c3aed&hide_border=true&custom_title=Combo%20Graph" />
+</p>
+
+---
+
+<p align="center">
+  <code>[ SESSION ACTIVE ] — thanks for dropping by, player 👾</code>
+</p>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:7c3aed,100:1a1033&height=120&section=footer" width="100%" />
+</p>
