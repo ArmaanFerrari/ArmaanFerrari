@@ -10,30 +10,33 @@
 </p>
  
 <p align="center">
-  <img src="https://img.shields.io/badge/LV.99-HACKER_MODE-c084fc?style=for-the-badge&labelColor=1a1033" alt="Level" />
+  <img src="https://img.shields.io/badge/LVL.999-HACKER_MODE-c084fc?style=for-the-badge&labelColor=1a1033" alt="Level" />
   <img src="https://komarev.com/ghpvc/?username=ArmaanFerrari&color=7c3aed&style=for-the-badge&label=PLAYERS+CONNECTED" alt="Profile views" />
   <a href="https://tryhackme.com/p/ArmaanAKAFerrari">
     <img src="https://img.shields.io/badge/TryHackMe-1a1033?style=for-the-badge&logo=tryhackme&logoColor=22d3ee" alt="TryHackMe" />
   </a>
 </p>
  
-<!-- ═══════════════ YOUR SILVER WOLF GIF ═══════════════ -->
+<!-- ═══════════════ RANDOM GIF (rotated by .github/workflows/rotate-gif.yml) ═══════════════ -->
 <p align="center">
-  <img src="[YOUR_GIF_URL_HERE](https://media1.tenor.com/m/vV4FH_VP86cAAAAC/silverwolf-silver-wolf-sp.gif)" width="460" />
+  <!-- GIF --><img src="assets/silverwolf-silver-wolf-sp.gif" width="460" /><!-- /GIF -->
 </p>
  
 ---
  
 ### `> whoami`
  
-```ts
-const ferrari = {
-  handle:     "FerrariXGamer",
-  class:      "Gamer // Aspiring Hacker",
-  mainQuest:  "Learning cybersecurity, one room at a time",
-  sideQuests: ["building cool stuff", "breaking cool stuff (legally)"],
-  status:     "online 🟢",
-};
+```bash
+┌──(ferrari㉿xgamer)-[~]
+└─$ cat player.json
+{
+  "handle":      "FerrariXGamer",
+  "alias":       "ArmaanFerrari",
+  "class":       "Gamer // Aspiring Hacker",
+  "main_quest":  "Learning cybersecurity, one room at a time",
+  "side_quests": ["building cool stuff", "breaking cool stuff (legally)"],
+  "status":      "online ▓▓▓▓▓▓▓░░░ 70% loaded"
+}
 ```
  
 ### `> cat current_quests.log`
