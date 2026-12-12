@@ -46,11 +46,10 @@
       <img src="https://img.shields.io/badge/Nmap-1a1033?style=for-the-badge" /><br/><br/>
       <sub><b>▸ SIDEARMS</b></sub><br/><br/>
       <img src="https://img.shields.io/badge/Wireshark-1a1033?style=for-the-badge&logo=wireshark&logoColor=22d3ee" /><br/>
-      <img src="https://img.shields.io/badge/Hashcat-1a1033?style=for-the-badge" /><br/>
-      <img src="https://img.shields.io/badge/John_the_Ripper-1a1033?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Hashcat-1a1033?style=for-the-badge" />
     </td>
     <td align="center" valign="middle" width="52%">
-      <!-- GIF --><img src="assets/silverwolf-silver-wolf-sp.gif" width="320" /><!-- /GIF -->
+      <!-- GIF --><img src="assets/silverwolf-silver-wolf-sp.gif" width="280" /><!-- /GIF -->
     </td>
     <td align="center" valign="top" width="24%">
       <sub><b>▸ SPELLBOOK</b></sub><br/><br/>
@@ -70,7 +69,7 @@
   <tr>
     <td colspan="3" align="center">
       <sub><b>▸ BACKPACK</b></sub><br/><br/>
-      <img src="https://img.shields.io/badge/Aircrack--ng-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Gobuster-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Wifite-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/NumPy-1a1033?style=flat-square&logo=numpy&logoColor=c084fc" /> <img src="https://img.shields.io/badge/Pandas-1a1033?style=flat-square&logo=pandas&logoColor=22d3ee" /> <img src="https://img.shields.io/badge/Matplotlib-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Linux-1a1033?style=flat-square&logo=linux&logoColor=c084fc" /> <img src="https://img.shields.io/badge/Windows-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/VMware-1a1033?style=flat-square&logo=vmware&logoColor=f472b6" /> <img src="https://img.shields.io/badge/Git-1a1033?style=flat-square&logo=git&logoColor=c084fc" /> <img src="https://img.shields.io/badge/GitHub-1a1033?style=flat-square&logo=github&logoColor=22d3ee" />
+      <img src="https://img.shields.io/badge/John_the_Ripper-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Aircrack--ng-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Gobuster-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Wifite-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/NumPy-1a1033?style=flat-square&logo=numpy&logoColor=c084fc" /> <img src="https://img.shields.io/badge/Pandas-1a1033?style=flat-square&logo=pandas&logoColor=22d3ee" /> <img src="https://img.shields.io/badge/Matplotlib-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/Linux-1a1033?style=flat-square&logo=linux&logoColor=c084fc" /> <img src="https://img.shields.io/badge/Windows-1a1033?style=flat-square" /> <img src="https://img.shields.io/badge/VMware-1a1033?style=flat-square&logo=vmware&logoColor=f472b6" /> <img src="https://img.shields.io/badge/Git-1a1033?style=flat-square&logo=git&logoColor=c084fc" /> <img src="https://img.shields.io/badge/GitHub-1a1033?style=flat-square&logo=github&logoColor=22d3ee" />
     </td>
   </tr>
  
@@ -85,37 +84,26 @@
   <!-- ── attributes ── -->
   <tr>
     <td colspan="3" align="center">
-      <sub><b>▸ ATTRIBUTES</b></sub>
-      <table>
-        <tr>
-          <td>🛡️ <b>HACKING</b></td><td>🟪🟪🟪🟪🟪🟪🟪⬛⬛⬛</td>
-          <td>🤖 <b>AI / ML</b></td><td>🟪🟪🟪🟪🟪🟪🟪⬛⬛⬛</td>
-        </tr>
-        <tr>
-          <td>📡 <b>NETWORKING</b></td><td>🟪🟪🟪🟪🟪🟪🟪⬛⬛⬛</td>
-          <td>🎮 <b>GAMING</b></td><td>🟪🟪🟪🟪🟪🟪🟪🟪🟪🟪</td>
-        </tr>
-        <tr>
-          <td>☕ <b>CAFFEINE</b></td><td>🟪🟪🟪🟪🟪🟪🟪🟪🟪⬛</td>
-          <td>😴 <b>SLEEP</b></td><td>🟪⬛⬛⬛⬛⬛⬛⬛⬛⬛</td>
-        </tr>
-      </table>
+      <sub><b>▸ ATTRIBUTES</b></sub><br/><br/>
+      🛡️ <b>HACKING</b> 🟪🟪🟪🟪⬛ &nbsp;&nbsp; 🤖 <b>AI/ML</b> 🟪🟪🟪🟪⬛ &nbsp;&nbsp; 📡 <b>NETWORKING</b> 🟪🟪🟪🟪⬛<br/>
+      🎮 <b>GAMING</b> 🟪🟪🟪🟪🟪 &nbsp;&nbsp; ☕ <b>CAFFEINE</b> 🟪🟪🟪🟪🟪 &nbsp;&nbsp; 😴 <b>SLEEP</b> 🟪⬛⬛⬛⬛
     </td>
   </tr>
  
-  <!-- ── quest log + achievements ── -->
+  <!-- ── quest log ── -->
   <tr>
     <td colspan="3">
-      <table width="100%">
-        <tr>
-          <td valign="top" width="50%">
             <sub><b>▸ ACTIVE QUESTS</b></sub><br/><br/>
             📡 Hunting telecom fraud and network anomalies with ML · <sub>DoT-funded research</sub><br/>
             🛡️ Clearing more <b>TryHackMe</b> rooms<br/>
             🎓 B.E. CSE at PEC · <sub>final boss: May 2027</sub><br/>
             🧩 Looking for a crew for CTFs and collabs
-          </td>
-          <td valign="top" width="50%">
+    </td>
+  </tr>
+ 
+  <!-- ── achievements ── -->
+  <tr>
+    <td colspan="3">
             <sub><b>▸ ACHIEVEMENTS</b></sub><br/><br/>
             🏆 <b>Research Fellow</b> · <sub>Cyber Security Research Center, PEC</sub><br/>
             🛡️ <b>20+ Labs Cleared</b> · <sub>TryHackMe: web exploitation, enumeration, privesc</sub><br/>
@@ -123,9 +111,6 @@
             🔐 <b>Password Breaker</b> · <sub>strength analyzer with entropy scoring and crack-time estimates</sub><br/>
             🎭 <b>Party Leader</b> · <sub>led a 30+ member team in the Dramatics Club</sub><br/>
             🔒 <b>???</b> · <sub><i>locked, keep grinding</i></sub>
-          </td>
-        </tr>
-      </table>
     </td>
   </tr>
  
