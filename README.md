@@ -107,7 +107,7 @@
             🧪 <b>Research Intern</b> · <sub>IIT BHU: built a defense against poisoning attacks in federated learning</sub><br/>
             🏆 <b>Research Fellow</b> · <sub>Cyber Security Research Center, PEC: telecom fraud and anomaly detection with ML</sub><br/>
             🎭 <b>Deepfake Hunter</b> · <sub>XceptionNet classifier, 91.76% accuracy on FaceForensics++, deployed on GCP</sub><br/>
-            🛡️ <b>50+ Labs Cleared</b> · <sub>TryHackMe, top 15%</sub><br/>
+            🛡️ <b>70+ Labs Cleared</b> · <sub>TryHackMe, top 9%</sub><br/>
             🚩 <b>Capture the Flag</b> · <sub>competed in Hackfinity Battle</sub><br/>
             🔐 <b>Password Breaker</b> · <sub>strength analyzer with entropy scoring and crack-time estimates</sub><br/>
             🤖 <b>Built an AI Sidekick</b> · <sub><a href="https://github.com/ArmaanFerrari/Beisaka">Beisaka</a>: voice assistant with YOLOv7 screen vision</sub><br/>
