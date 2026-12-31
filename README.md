@@ -49,7 +49,7 @@
       <img src="https://img.shields.io/badge/Hashcat-1a1033?style=for-the-badge" />
     </td>
     <td align="center" valign="middle" width="52%">
-      <!-- GIF --><img src="assets/silver-wolf-lvl-999.gif" width="280" /><!-- /GIF -->
+      <!-- GIF --><img src="assets/low-cortisol-hsr.gif" width="280" /><!-- /GIF -->
     </td>
     <td align="center" valign="top" width="24%">
       <sub><b>▸ SPELLBOOK</b></sub><br/><br/>
